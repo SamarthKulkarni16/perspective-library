@@ -1,25 +1,25 @@
-# PL SYNC 2026-12-20 17:11 IST: original changed, all 4 language sites rebuilt, tested and deployed
+# PL SYNC 2026-12-24 08:10 IST: original changed, all 4 language sites rebuilt, tested and deployed
 
-# PL LANGUAGE SITES 2026-12-20 17:11 IST
+# PL LANGUAGE SITES 2026-12-24 08:10 IST
 
 ## hi: build rc=0 (0=complete 3=some English left 2=failed), test rc=0
-books = 5
-stats = {'cache': 148}
+books = 6
+stats = {'cache': 152, 'llm': 12, 'llm_style': 2, 'llm_reject_English': 1, 'repaired': 1, 'llm_repaired': 1}
 complete = True
 engine_key = True
 model = samarth-free-chain
-last_error = 
+last_error = llm: timed out
 failures = []
 missing = []
 untranslated = []
 uncovered_ui = ['ARTICLES', 'array in the source code.']
 LANGTEST [hi] RESULT: ALL PASS
-[hi] book learn-from-constraints
-[hi] DONE complete=True stats={'cache': 148} missing=[]
+[hi] 10 new blocks translated, stats={'cache': 131, 'llm': 9, 'llm_style': 2, 'llm_reject_English': 1, 'repaired': 1, 'llm_repaired': 1}
+[hi] DONE complete=True stats={'cache': 152, 'llm': 12, 'llm_style': 2, 'llm_reject_English': 1, 'repaired': 1, 'llm_repaired': 1} missing=[]
 
 ## ar: build rc=0 (0=complete 3=some English left 2=failed), test rc=0
-books = 5
-stats = {'cache': 157}
+books = 6
+stats = {'cache': 161, 'llm': 13, 'llm_reject_English': 1}
 complete = True
 engine_key = True
 model = samarth-free-chain
@@ -29,12 +29,12 @@ missing = []
 untranslated = []
 uncovered_ui = ['ARTICLES', 'array in the source code.']
 LANGTEST [ar] RESULT: ALL PASS
-[ar] book learn-from-constraints
-[ar] DONE complete=True stats={'cache': 157} missing=[]
+[ar] 10 new blocks translated, stats={'cache': 140, 'llm': 10, 'llm_reject_English': 1}
+[ar] DONE complete=True stats={'cache': 161, 'llm': 13, 'llm_reject_English': 1} missing=[]
 
 ## pt: build rc=0 (0=complete 3=some English left 2=failed), test rc=0
-books = 5
-stats = {'cache': 158}
+books = 6
+stats = {'cache': 162, 'llm': 13, 'llm_reject_lines': 1}
 complete = True
 engine_key = True
 model = samarth-free-chain
@@ -44,12 +44,12 @@ missing = []
 untranslated = []
 uncovered_ui = ['ARTICLES', 'array in the source code.']
 LANGTEST [pt] RESULT: ALL PASS
-[pt] book learn-from-constraints
-[pt] DONE complete=True stats={'cache': 158} missing=[]
+[pt] 10 new blocks translated, stats={'cache': 141, 'llm': 10}
+[pt] DONE complete=True stats={'cache': 162, 'llm': 13, 'llm_reject_lines': 1} missing=[]
 
 ## es: build rc=0 (0=complete 3=some English left 2=failed), test rc=0
-books = 5
-stats = {'cache': 158}
+books = 6
+stats = {'cache': 162, 'llm': 13}
 complete = True
 engine_key = True
 model = samarth-free-chain
@@ -59,5 +59,5 @@ missing = []
 untranslated = []
 uncovered_ui = ['ARTICLES', 'array in the source code.']
 LANGTEST [es] RESULT: ALL PASS
-[es] book learn-from-constraints
-[es] DONE complete=True stats={'cache': 158} missing=[]
+[es] 10 new blocks translated, stats={'cache': 141, 'llm': 10}
+[es] DONE complete=True stats={'cache': 162, 'llm': 13} missing=[]
